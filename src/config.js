@@ -1,0 +1,2 @@
+export const OPENWEATHER_API_KEY = 'https://api.openweathermap.org/data/2.5/weather?q=Hanoi&appid=130201b3c47791407f12dfada5f00fec'
+export const OPENWEATHER_BASE = 'https://api.openweathermap.org/data/2.5'
